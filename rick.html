@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ITTU Digital – Produtos que simplificam sua vida</title>
+  <meta name="description" content="Planners, templates, checklists, roteiros, scripts e muito mais. Tudo digital, acesso imediato." />
+  <style>
+    :root{
+      --bg:#0b0b10; --card:#12121a; --muted:#a3a3b2; --text:#f5f7fb; --primary:#7c5cff; --accent:#22d3ee;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Noto Sans","Apple Color Emoji","Segoe UI Emoji";background:linear-gradient(180deg,#0b0b10 0%,#0f0f16 100%);color:var(--text)}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .hero{display:grid;gap:16px;padding:32px 0;text-align:center}
+    .badge{display:inline-flex;gap:8px;align-items:center;background:rgba(124,92,255,.12);border:1px solid rgba(124,92,255,.35);color:#cbb6ff;padding:6px 10px;border-radius:999px;font-size:12px}
+    h1{font-size:36px;line-height:1.15;margin:8px 0}
+    .sub{color:var(--muted);max-width:760px;margin:0 auto}
+    .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+    .btn{padding:12px 18px;border-radius:14px;border:1px solid #272739;background:#1a1a26;color:#fff;font-weight:600}
+    .btn.primary{background:linear-gradient(135deg,var(--primary),#5a34ff);border-color:transparent}
+    .btn:hover{opacity:.92}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:28px}
+    .card{grid-column:span 12;background:var(--card);border:1px solid #222235;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease, box-shadow .18s ease}
+    .card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+    .thumb{height:180px;background:radial-gradient(80% 80% at 20% 10%,rgba(34,211,238,.35),transparent 60%), radial-gradient(80% 80% at 80% 80%,rgba(124,92,255,.35),transparent 60%), #0e0e14;display:flex;align-items:center;justify-content:center;font-weight:700;letter-spacing:.5px}
+    .content{padding:16px}
+    .title{font-size:18px;margin:0 0 6px}
+    .desc{color:var(--muted);font-size:14px;min-height:44px}
+    .price{margin:12px 0;font-weight:800}
+    .row{display:flex;gap:10px;align-items:center;justify-content:space-between}
+    .buy{padding:10px 14px;border-radius:12px;background:linear-gradient(135deg,#22d3ee,#1fb6d7);color:#062129;font-weight:800;border:none;cursor:pointer}
+    .meta{font-size:12px;color:#8b8ba3}
+    .footer{opacity:.7;text-align:center;padding:32px 0;font-size:13px}
+    @media(min-width:720px){.card{grid-column:span 6}.thumb{height:160px}}
+    @media(min-width:1024px){.card{grid-column:span 4}.thumb{height:150px}}
+    .pill{display:inline-flex;gap:8px;align-items:center;background:#171725;border:1px solid #26263a;color:#cdd1ff;padding:6px 10px;border-radius:999px;font-size:12px;margin-right:8px}
+    .section-title{display:flex;justify-content:space-between;align-items:center;margin-top:36px;margin-bottom:8px}
+    .search{flex:1;max-width:360px;background:#131320;border:1px solid #24243a;border-radius:12px;padding:10px 12px;color:#dfe3ff}
+    .ribbon{position:relative}
+    .ribbon::after{content:"NOVO";position:absolute;top:12px;right:-28px;background:linear-gradient(135deg,#ff7ce5,#7c5cff);transform:rotate(35deg);color:white;padding:4px 36px;font-size:11px;border-radius:2px;letter-spacing:.6px}
+    .hidden{display:none}
+  </style>
+</head>
+<body>
+  <header class="container hero">
+    <span class="badge">🚀 Acesso imediato • Download na hora</span>
+    <h1>ITTU Digital — Loja de Produtos Digitais</h1>
+    <p class="sub">Planners, templates, checklists, roteiros, scripts, wallpapers e muito mais. Compra uma vez, baixa na hora. Sem firula.</p>
+    <div class="cta">
+      <a class="btn primary" href="#produtos">Ver produtos</a>
+      <a class="btn" href="#combo">Pacotão completo</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section-title">
+      <h2 id="produtos">Produtos</h2>
+      <input id="search" class="search" placeholder="Buscar: planner, currículo, scripts…" />
+    </div>
+
+    <section class="grid" id="cards">
+      <!-- 1 Planner -->
+      <article class="card" data-tags="planner estudo finanças treino notion pdf">
+        <div class="thumb ribbon">PLANNER</div>
+        <div class="content">
+          <h3 class="title">Planner Digital 3‑em‑1 (Estudos • Finanças • Treino)</h3>
+          <p class="desc">Template prático em PDF/Notion com calendários, metas, hábitos e acompanhamento de treino/financeiro.</p>
+          <div class="row">
+            <span class="price">R$ 29,90</span>
+            <a class="buy" href="#KIWIFY_PLANNER" target="_blank" rel="noopener">Comprar</a>
+          </div>
+          <div class="meta">Formato: PDF + link Notion • Atualizações grátis</div>
+        </div>
+      </article>
+
+      <!-- 2 Currículos -->
+      <article class="card" data-tags="curriculo curriculum canva emprego trabalho modelo">
+        <div class="thumb">CURRÍCULOS</div>
+        <div class="content">
+          <h3 class="title">Pacote 10 Templates de Currículo + Carta</h3>
+          <p class="desc">Modelos editáveis no Canva (clássico, moderno e criativo) + carta de apresentação padrão.</p>
+          <div class="row">
+            <span class="price">R$ 24,90</span>
+            <a class="buy" href="#KIWIFY_CV" target="_blank" rel="noopener">Comprar</a>
+          </div>
+          <div class="meta">Editável no Canva • Tamanhos A4/US Letter</div>
+        </div>
+      </article>
+
+      <!-- 3 Fichas de estudo -->
+      <article class="card" data-tags="estudo enem resumos escola concursos fichas pdf">
+        <div class="thumb">ESTUDOS</div>
+        <div class="content">
+          <h3 class="title">Pack Fichas de Estudo (ENEM/Concursos)</h3>
+          <p class="desc">Resumos objetivos (2–3 págs) de matemática, português, redação e atualidades. Imprima ou use digital.</p>
+          <div class="row">
+            <span class="price">R$ 19,90</span>
+            <a class="buy" href="#KIWIFY_FICHAS" target="_blank" rel="noopener">Comprar</a>
+          </div>
+          <div class="meta">PDF em alta • Atualizações trimestrais</div>
+        </div>
+      </article>
+
+      <!-- 4 Pacote design -->
+      <article class="card" data-tags="fontes icones mockup design zip pacote recursos">
+        <div class="thumb">DESIGN KIT</div>
+        <div class="content">
+          <h3 class="title">Pacote Criativo: Fontes + Ícones + Mockups</h3>
+          <p class="desc">Coleção curada, organizada em pastas + catálogo PDF. Pronto pra usar no Canva/PS.</p>
+          <div class="row">
+            <span class="price">R$ 17,90</span>
+            <a class="buy" href="#KIWIFY_DESIGN" target="_blank" rel="noopener">Comprar</a>
+          </div>
+          <div class="meta">Licenças Free/CC • Arquivo ZIP</div>
+        </div>
+      </article>
+
+      <!-- 5 Roteiros prontos -->
+      <article class="card" data-tags="roteiros motivação vendas palestras scripts copy">
+        <div class="thumb">ROTEIROS</div>
+        <div class="content">
+          <h3 class="title">20 Roteiros Prontos (Motivação • Vendas • Palestras)</h3>
+          <p class="desc">Estrutura de abertura, gancho, conteúdo e CTA. Ideal pra reels, palestras e aulas.</p>
+          <div class="row">
+            <span class="price">R$ 39,90</span>
+            <a class="buy" href="#KIWIFY_ROTEIROS" target="_blank" rel="noopener">Comprar</a>
+          </div>
+          <div class="meta">Formato: DOCX + PDF • Bônus: 50 CTAs</div>
+        </div>
+      </article>
+
+      <!-- 6 Scripts de automação -->
+      <article class="card" data-tags="python automacao scripts produtividade arquivos windows linux">
+        <div class="thumb">PY SCRIPTS</div>
+        <div class="content">
+          <h3 class="title">Kit 10 Scripts de Automação (Python)</h3>
+          <p class="desc">Organizar pastas, renomear arquivos, extrair texto, converter PDFs e mais. Iniciante‑friendly.</p>
+          <div class="row">
+            <span class="price">R$ 49,90</span>
+            <a class="buy" href="#KIWIFY_PY" target="_blank" rel="noopener">Comprar</a>
+          </div>
+          <div class="meta">Compatível Win/Mac/Linux • README incluso</div>
+        </div>
+      </article>
+
+      <!-- 7 Wallpapers -->
+      <article class="card" data-tags="wallpaper anime minimalista natureza 4k mobile pack">
+        <div class="thumb">WALLPAPERS</div>
+        <div class="content">
+          <h3 class="title">Pack 60 Wallpapers (4K + Mobile)</h3>
+          <p class="desc">Coleções Anime, Minimal, Nature. Arquivos otimizados + versões verticais pra celular.</p>
+          <div class="row">
+            <span class="price">R$ 12,90</span>
+            <a class="buy" href="#KIWIFY_WP" target="_blank" rel="noopener">Comprar</a>
+          </div>
+          <div class="meta">ZIP organizado por tema • Uso pessoal</div>
+        </div>
+      </article>
+
+      <!-- 8 Guia turístico -->
+      <article class="card" data-tags="guia viagem turismo mapas roteiro sp rio lisboa tokyo paris">
+        <div class="thumb">GUIA VIAGEM</div>
+        <div class="content">
+          <h3 class="title">Guia Turístico Digital (5 cidades)</h3>
+          <p class="desc">Roteiros de 3/5/7 dias, mapas, custos médios, golpes comuns e apps úteis.</p>
+          <div class="row">
+            <span class="price">R$ 34,90</span>
+            <a class="buy" href="#KIWIFY_GUIA" target="_blank" rel="noopener">Comprar</a>
+          </div>
+          <div class="meta">PDF interativo • Links externos úteis</div>
+        </div>
+      </article>
+
+      <!-- 9 Checklists fitness -->
+      <article class="card" data-tags="checklist saúde fitness treino alimentação sono hábitos">
+        <div class="thumb">CHECKLISTS</div>
+        <div class="content">
+          <h3 class="title">10 Checklists Saúde & Fitness</h3>
+          <p class="desc">Alimentação, treino iniciante, sono, água, alongamentos, mercado e organização semanal.</p>
+          <div class="row">
+            <span class="price">R$ 14,90</span>
+            <a class="buy" href="#KIWIFY_FIT" target="_blank" rel="noopener">Comprar</a>
+          </div>
+          <div class="meta">PDF para imprimir • Uso pessoal</div>
+        </div>
+      </article>
+
+      <!-- 10 Listas prontas -->
+      <article class="card" data-tags="listas prompts ia hashtags emails marketing planilhas">
+        <div class="thumb">LISTAS PRO</div>
+        <div class="content">
+          <h3 class="title">Megapack: Hashtags, E-mails e Prompts de IA</h3>
+          <p class="desc">+ de 1000 itens prontos pra copiar/colar. Organizado em planilhas e PDFs.</p>
+          <div class="row">
+            <span class="price">R$ 59,90</span>
+            <a class="buy" href="#KIWIFY_LISTAS" target="_blank" rel="noopener">Comprar</a>
+          </div>
+          <div class="meta">XLSX + PDF • Atualizações inclusas</div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Combo -->
+    <section id="combo" class="grid">
+      <article class="card" style="grid-column:span 12">
+        <div class="thumb" style="height:120px">PACOTÃO</div>
+        <div class="content">
+          <h3 class="title">Pacotão Completo (os 10 produtos)</h3>
+          <p class="desc">Tudo numa compra só, com desconto bruto. Download imediato de todos os arquivos.</p>
+          <div class="row">
+            <span class="price">R$ 97,00</span>
+            <a class="buy" href="#KIWIFY_COMBO" target="_blank" rel="noopener">Comprar</a>
+          </div>
+          <div class="meta">Inclui futuras atualizações por 6 meses</div>
+        </div>
+      </article>
+    </section>
+
+    <section class="container" style="padding:8px 0">
+      <div class="pill">🛡️ 7 dias de garantia</div>
+      <div class="pill">⚡ Entrega instantânea</div>
+      <div class="pill">💬 Suporte por e‑mail</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> ITTU Digital. Todos os direitos reservados. • <a href="#" id="politicas">Políticas</a></p>
+  </footer>
+
+  <script>
+    // ano
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // busca
+    const input = document.getElementById('search');
+    const cards = Array.from(document.querySelectorAll('#cards .card'));
+    input.addEventListener('input', (e)=>{
+      const q = e.target.value.toLowerCase().trim();
+      cards.forEach(card=>{
+        const text = (card.innerText + ' ' + (card.dataset.tags||'')).toLowerCase();
+        const show = !q || text.includes(q);
+        card.style.display = show ? 'flex' : 'none';
+      })
+    });
+
+    // link de políticas (placeholder)
+    document.getElementById('politicas').addEventListener('click', (e)=>{
+      e.preventDefault();
+      alert('Política de Reembolso: 7 dias. Suporte: seuemail@dominio.com. Produtos digitais para uso pessoal.');
+    })
+  </script>
+</body>
+</html>
